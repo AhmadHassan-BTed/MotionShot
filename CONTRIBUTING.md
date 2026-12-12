@@ -6,7 +6,7 @@ Contributions to MotionShot are welcomed and appreciated. Please take a moment t
 
 ## Code of Conduct
 
-Participation in this project is governed by the [Code of Conduct](CODE_OF_CONDUCT.md). Please adhere to these standards in all interactions.
+Participation in this project is governed by the [Code of Conduct](.github/CODE_OF_CONDUCT.md). Please adhere to these standards in all interactions.
 
 ---
 
